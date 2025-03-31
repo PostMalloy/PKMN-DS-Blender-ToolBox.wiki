@@ -1,0 +1,3 @@
+Welcome to the PKMN-DS-Blender-ToolBox wiki!
+
+Trifindo's PDSMS mapping tool accepts importing traditional .obj files into a tileset. It even accepts vertex colored .obj files! Blender can export vertex colors as part of an .obj file, and PDSMS can read them, so why are they stripped as part of the import to PDSMS? The reason is because PDSMS expects vertex colors to be written in a slightly different format than the standard .obj file from the blender export, and vice versa. It's therefore relatively simple to write a blender addon to modify the .obj file into a format that PDSMS expects (in the case of the export script) or a format that blender expects (in the case of the import one). 
